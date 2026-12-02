@@ -14,7 +14,6 @@
 
 ✉️ You can email me at [pyttahmahugu@gmail.com](mailto:pyttahmahugu@gmail.com).
 
-📄 Please have a look at my [Résumé](https://drive.google.com/file/d/1KOEhcTX3uRHv5sxS2w127nIUAlDRty4l/view?usp=sharing) for more details about me.
 
 ---
 
