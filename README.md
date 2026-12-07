@@ -14,7 +14,7 @@
 
 🌐 **Portfolio:** [View My Portfolio](https://mahugu-pm10.github.io/peter-mahugu-portfolio/)
 
-📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1KOEhcTX3uRHv5sxS2w127nIUAlDRty4l/view?usp=drive_link)
+<!--📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1KOEhcTX3uRHv5sxS2w127nIUAlDRty4l/view?usp=drive_link) -->
 
 ✉️ **Email:** [pyttahmahugu@gmail.com](mailto:pyttahmahugu@gmail.com)
 
