@@ -38,4 +38,3 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peter-mahugu-75b798311/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pyttahmahugu@gmail.com)
 [![Visit My Website](https://img.shields.io/badge/Visit_My_Website-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mahugu-pm10.github.io/peter-mahugu-portfolio/)
-[![View My Resume](https://img.shields.io/badge/View_My_Resume-8A2BE2?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1KOEhcTX3uRHv5sxS2w127nIUAlDRty4l/view?usp=drive_link)
